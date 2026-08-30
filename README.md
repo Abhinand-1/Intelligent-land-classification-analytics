@@ -30,27 +30,7 @@ palakkad-landcover-webapp/
 
 ---
 
-## 🚀 Quick Setup & Installation
 
-### 1. Install Dependencies
-```bash
-pip install -r requirements.txt
-```
-
-### 2. Authenticate Google Earth Engine
-If you haven't authenticated Earth Engine on your machine yet, run:
-```bash
-earthengine authenticate
-```
-This opens a web browser to log in with your Google account and grant Earth Engine permissions.
-
-### 3. Launch the Web Application
-```bash
-streamlit run app.py
-```
-
-Once running, navigate to `http://localhost:8501` in your browser.
-Enter your **GCP Project ID** in the sidebar control panel.
 
 ---
 
